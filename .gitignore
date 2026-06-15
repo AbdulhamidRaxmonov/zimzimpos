@@ -1,0 +1,80 @@
+# ─────────────────────────────────────
+# Laravel Backend
+# ─────────────────────────────────────
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/vendor/
+backend/node_modules/
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/app/public/*
+backend/bootstrap/cache/*.php
+backend/public/storage
+backend/.phpunit.cache
+backend/database/database.sqlite
+backend/.phpunit.result.cache
+
+# ─────────────────────────────────────
+# Flutter Apps (Desktop + Mobile)
+# ─────────────────────────────────────
+
+# Desktop App
+desktop_app/.dart_tool/
+desktop_app/.flutter-plugins
+desktop_app/.flutter-plugins-dependencies
+desktop_app/.packages
+desktop_app/build/
+desktop_app/windows/
+desktop_app/macos/
+desktop_app/linux/
+desktop_app/.idea/
+desktop_app/*.iml
+desktop_app/pubspec.lock
+
+# Customer App
+customer_app/.dart_tool/
+customer_app/.flutter-plugins
+customer_app/.flutter-plugins-dependencies
+customer_app/.packages
+customer_app/build/
+customer_app/android/
+customer_app/ios/
+customer_app/.idea/
+customer_app/*.iml
+customer_app/pubspec.lock
+
+# Worker App
+worker_app/.dart_tool/
+worker_app/.flutter-plugins
+worker_app/.flutter-plugins-dependencies
+worker_app/.packages
+worker_app/build/
+worker_app/android/
+worker_app/ios/
+worker_app/.idea/
+worker_app/*.iml
+worker_app/pubspec.lock
+
+# ─────────────────────────────────────
+# General
+# ─────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+*.log
+*.tmp
+*.temp
+.env.local
+.env.*.local
